@@ -19,7 +19,8 @@
 
 ## About Me
 
-I am passionate about building complete, well-crafted software and web applications. I love bringing perceptive algorithms into real-world scenarios while paying close attention to UI/UX design—ensuring projects are not only fully functional, but also visually appealing and smooth to interact with. I truly enjoy transforming ideas into usable, elegant products that solve real-world problems.
+I work in AI engineering and software development. I enjoy turning ideas into complete, polished products, and love experimenting across different domains.
+Beyond implementation, I care deeply about details that make software intuitive, clean, and pleasant to use. Nothing beats watching an idea slowly come to life.
 
 ---
 
