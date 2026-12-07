@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">LIU</h1>
-<h3 align="center">Full-Stack | Perceptive AI | Backend Engineering</h3>
+<h3 align="center">AI Engineering | Full-Stack Development</h3>
 
 <p align="center">
   <img src="https://api.visitorbadge.io/api/visitors?path=Liu-302&label=VIEWS&labelColor=141321&countColor=8A2BE2&style=for-the-badge" alt="Profile Views" />
