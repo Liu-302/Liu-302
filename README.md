@@ -33,7 +33,7 @@ Beyond implementation, I care deeply about details that make software intuitive,
 
 ---
 
-## Tech Stack
+## What I Work With
 
 <table>
   <tr>
